@@ -1,0 +1,27 @@
+-- Display settings for reading the analogy_gold database in psql.
+--
+-- Start psql with them, from the analogy_gold folder:
+--     PSQLRC=config/psqlrc psql "$ANALOGY_GOLD_DATABASE_URL"
+-- or load them inside psql:   \i config/psqlrc
+--
+-- The file belongs to this project. It is not installed as ~/.psqlrc.
+--
+-- These settings change only how psql prints results. They change nothing
+-- in the database, and the data a query returns is the same.
+
+-- Keep each value under its column heading; a long value continues on the
+-- next line inside its own column instead of running across the screen.
+\pset format wrapped
+
+-- When a result has too many columns to fit across the screen even so,
+-- print each row as a list instead: one column per line, name on the left.
+-- (\x on: always a list.  \x off: always a table.  \x auto: this setting.)
+\x auto
+
+-- Draw the lines with box characters. A value that continues on the next
+-- line is then marked with "…" rather than with a full stop.
+\pset linestyle unicode
+
+-- Print the whole result at once rather than a screen at a time.
+-- (\pset pager on: a screen at a time; Space for the next screen, q to stop.)
+\pset pager off

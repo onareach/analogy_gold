@@ -1,0 +1,401 @@
+# Import configuration: the analogy benchmarks used by AEH.
+#
+# Run with:   analogy-gold import config/import_aeh_benchmarks.toml
+#
+# The file has three kinds of entry. Each supplies the values of one database row.
+#
+#   [[source]]   one acquisition of files from one place      -> tbl_import_source
+#   [[dataset]]  one named collection, with its attribution   -> tbl_import_dataset
+#   [[file]]     one retained file                            -> tbl_import_file
+#
+# A [[file]] names its source by `key` and its dataset by `name`. Its
+# `stored_path` is relative to data/raw/. `serialization` says how the file is
+# written (jsonl or csv); it is not taken from the file name. `byte_size`,
+# `sha256` and `record_count` say what the retained file is expected to be;
+# the import refuses a file that differs.
+#
+# Where the values come from
+#   Web addresses, revisions, citations, licenses, sizes, checksums and record
+#   counts were taken on 2026-11-25 from AEH's manifest (data/MANIFEST.json in
+#   the AEH project, created 2026-11-16T18:45:45+00:00,
+#   sha256 09559aa576d9ee9f2a7eb810bb6c5186f3aa5ea2d2ad7b70a2b6234a07fa9584).
+#   Dataset attribution was taken from the README and LICENSE files retained
+#   beside the data. Where neither states something, the setting is left out.
+#   This file does not depend on AEH: everything the import needs is written here.
+#
+# Scope: 6 sources, 9 datasets, 19 files, 10,219 records.
+# PIQA and COPA are excluded. NTS, AnalogyKB and AEH's prepared items are deferred.
+
+# ---------------------------------------------------------------------------
+# Sources
+# ---------------------------------------------------------------------------
+
+[[source]]
+key         = "relbert_analogy_questions"
+name        = "relbert/analogy_questions"
+location    = "https://huggingface.co/datasets/relbert/analogy_questions/tree/d607d2b6dbe4cf86623fa542bc6d696e10ec3799"
+revision    = "d607d2b6dbe4cf86623fa542bc6d696e10ec3799"
+citation    = "Ushio, Espinosa-Anke, Schockaert & Camacho-Collados 2021, ACL"
+license     = "CC-BY-NC-4.0 (per README)"
+acquired_on = 2026-11-10
+notes       = "Hugging Face dataset repository. Supplies six datasets in one common record layout. Copied on 2026-11-25 from the download held by AEH. acquired_on is the date of AEH's copy."
+
+[[source]]
+key         = "ekar_english"
+name        = "jiangjiechen/ekar_english"
+location    = "https://huggingface.co/datasets/jiangjiechen/ekar_english/tree/a4aa3ae597a4308ef79cd34138a2ddeba611ed51"
+revision    = "a4aa3ae597a4308ef79cd34138a2ddeba611ed51"
+citation    = "Chen et al. 2022, ACL Findings"
+license     = "afl-3.0 (dataset card header in README.md; the card's Licensing Information section is not filled in)"
+acquired_on = 2026-11-10
+notes       = "Hugging Face dataset repository. Copied on 2026-11-25 from the download held by AEH. acquired_on is the date of AEH's copy."
+
+[[source]]
+key         = "analobench"
+name        = "jhu-clsp/AnaloBench"
+location    = "https://huggingface.co/datasets/jhu-clsp/AnaloBench/tree/58c09414e35f38dd010e7cc87d3e2a5d24f151cc"
+revision    = "58c09414e35f38dd010e7cc87d3e2a5d24f151cc"
+citation    = "Ye et al. 2024, EMNLP"
+license     = "apache-2.0 (dataset card header in README.md)"
+acquired_on = 2026-11-10
+notes       = "Hugging Face dataset repository. Noted by AEH: README says 24.4k rows for T1-Full-S1; the file has 2,460 rows (Index 0-2459, 340 distinct source sentences). HF viewer agrees. Copied on 2026-11-25 from the download held by AEH. acquired_on is the date of AEH's copy."
+
+[[source]]
+key         = "arn_zenodo_11044026"
+name        = "Zenodo record 11044026"
+location    = "https://zenodo.org/records/11044026"
+revision    = "11044026"
+citation    = "Sourati, Ilievski, Sommerauer & Jiang 2024, TACL"
+acquired_on = 2026-11-10
+notes       = "Noted by AEH: Paper reports 1,096 items; released CSV has 1,095 (ids 1-1096, id 753 absent). Cells far/low 294, near/low 294, far/high 254, near/high 253. The retained files do not state a license; AEH's manifest says \"see Zenodo record page\". Copied on 2026-11-25 from the download held by AEH. acquired_on is the date of AEH's copy."
+
+[[source]]
+key         = "relbert_scientific_and_creative_analogy"
+name        = "relbert/scientific_and_creative_analogy"
+location    = "https://huggingface.co/datasets/relbert/scientific_and_creative_analogy/tree/6c1379cb6e1554f34c878040af700aa798bf9f62"
+revision    = "6c1379cb6e1554f34c878040af700aa798bf9f62"
+citation    = "Ushio et al. (relbert) packaging of Czinczoll et al. 2022"
+license     = "other (dataset card); underlying data MIT"
+acquired_on = 2026-11-16
+notes       = "Hugging Face dataset repository. Its README was absent from AEH's copy and is not retained. Copied on 2026-11-25 from the download held by AEH. acquired_on is the date of AEH's copy."
+
+[[source]]
+key         = "scan_analogies"
+name        = "taczin/SCAN_analogies"
+location    = "https://github.com/taczin/SCAN_analogies/tree/91cb1ef118178be2710e09d16d381ea8b1d1fab4"
+revision    = "91cb1ef118178be2710e09d16d381ea8b1d1fab4"
+citation    = "Czinczoll, Yannakoudakis, Mishra & Shutova 2022, Findings of EMNLP (SCAN)"
+license     = "MIT (LICENSE file in the repository)"
+acquired_on = 2026-11-16
+notes       = "GitHub repository of the SCAN authors. Copied on 2026-11-25 from the download held by AEH. acquired_on is the date of AEH's copy."
+
+# ---------------------------------------------------------------------------
+# Datasets
+# ---------------------------------------------------------------------------
+
+[[dataset]]
+name        = "SAT"
+description = "Multiple-choice word-pair analogy questions."
+notes       = "Origin not stated: the README of relbert/analogy_questions does not mention SAT. Each record's prefix field says where the question came from."
+
+[[dataset]]
+name        = "U2"
+description = "Multiple-choice word-pair analogy questions."
+citation    = "EnglishForEveryone, https://englishforeveryone.org/Topics/Analogies.html (original reference given in the README of relbert/analogy_questions)"
+
+[[dataset]]
+name        = "U4"
+description = "Multiple-choice word-pair analogy questions."
+citation    = "EnglishForEveryone, https://englishforeveryone.org/Topics/Analogies.html (original reference given in the README of relbert/analogy_questions)"
+
+[[dataset]]
+name        = "Google"
+description = "Multiple-choice word-pair analogy questions."
+creators    = "Mikolov et al."
+citation    = "Mikolov et al. (2013), https://www.aclweb.org/anthology/N13-1090.pdf (original reference given in the README of relbert/analogy_questions)"
+
+[[dataset]]
+name        = "BATS"
+description = "Multiple-choice word-pair analogy questions."
+creators    = "Gladkova et al."
+citation    = "Gladkova et al. (2016), https://www.aclweb.org/anthology/N18-2017.pdf (original reference given in the README of relbert/analogy_questions)"
+
+[[dataset]]
+name        = "SCAN"
+description = "Scientific and Creative Analogies. Word-pair analogy questions as packaged by relbert, together with the term lists and the authors' table of term pairs that they derive from."
+creators    = "Czinczoll, Yannakoudakis, Mishra & Shutova"
+citation    = "Czinczoll, Yannakoudakis, Mishra & Shutova 2022, Findings of EMNLP (SCAN)"
+license     = "MIT (LICENSE file of taczin/SCAN_analogies)"
+
+[[dataset]]
+name        = "E-KAR"
+description = "Explainable Knowledge-intensive Analogical Reasoning benchmark, English version. Multiple-choice analogy questions with explanations."
+creators    = "Jiangjie Chen, Rui Xu, Ziquan Fu, Wei Shi, Zhongqiao Li, Xinbo Zhang, Changzhi Sun, Lei Li, Yanghua Xiao, Hao Zhou"
+citation    = "Chen et al. 2022, \"E-KAR: A Benchmark for Rationalizing Natural Language Analogical Reasoning\", Findings of ACL 2022, https://aclanthology.org/2022.findings-acl.311"
+license     = "afl-3.0 (dataset card header; the card's Licensing Information section is not filled in)"
+
+[[dataset]]
+name        = "AnaloBench"
+description = "Story analogy benchmark. The retained files are task T1 with one-sentence stories: one story and four candidate stories."
+creators    = "Xiao Ye, Andrew Wang, Jacob Choi, Yining Lu, Shreya Sharma, Lingfeng Shen, Vijay Tiyyala, Nicholas Andrews, Daniel Khashabi"
+citation    = "Ye et al. 2024, \"AnaloBench: Benchmarking the Identification of Abstract and Long-context Analogies\", arXiv:2402.12370"
+license     = "apache-2.0 (dataset card header)"
+
+[[dataset]]
+name        = "ARN"
+description = "Analogical Reasoning on Narratives. A query narrative with two candidate narratives."
+creators    = "Sourati, Ilievski, Sommerauer & Jiang"
+citation    = "Sourati, Ilievski, Sommerauer & Jiang 2024, TACL"
+
+# ---------------------------------------------------------------------------
+# Files
+# ---------------------------------------------------------------------------
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "SAT"
+path_in_source  = "dataset/sat/test.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/sat/test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 73701
+sha256          = "24a37fa9598ac47de643e6b98045987cc3b4443a82eb1832c937bfe15b438eda"
+record_count    = 337
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "SAT"
+path_in_source  = "dataset/sat/valid.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/sat/valid.jsonl"
+file_role       = "questions"
+split_label     = "valid"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 7994
+sha256          = "d4bc8dfddb4bfc7bec07752602afd3438b4469b6e4c8dc096356d1db9596f1dd"
+record_count    = 37
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "U2"
+path_in_source  = "dataset/u2/test.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/u2/test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 40778
+sha256          = "8975f03d91e49a180f4c9bc4b8b3a511804498eb377fa6cb0762ec9ee0c4f872"
+record_count    = 228
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "U2"
+path_in_source  = "dataset/u2/valid.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/u2/valid.jsonl"
+file_role       = "questions"
+split_label     = "valid"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 4220
+sha256          = "57cc2c17fce6fb817f080e1f4323eefbf371904f181635b00da209b686864081"
+record_count    = 24
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "U4"
+path_in_source  = "dataset/u4/test.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/u4/test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 79426
+sha256          = "f2e7dc719e45347d4363b769d83b7fef47a41bf3c8c0ede21cb5b7c7cd3d1558"
+record_count    = 432
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "U4"
+path_in_source  = "dataset/u4/valid.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/u4/valid.jsonl"
+file_role       = "questions"
+split_label     = "valid"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 8886
+sha256          = "6ed6d3b84f4ce7c7230b760635befc8a25a8ebde565e69282fc50dbeea75d7c4"
+record_count    = 48
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "Google"
+path_in_source  = "dataset/google/test.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/google/test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 90525
+sha256          = "126f98cf2ba38c7eba407db65fa6aa0648e5668d581e367be1b186213d7348cb"
+record_count    = 500
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "Google"
+path_in_source  = "dataset/google/valid.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/google/valid.jsonl"
+file_role       = "questions"
+split_label     = "valid"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 9030
+sha256          = "5d98c3eeffd8e5449785f5a28b2b037241425785426aad997ae88920426ea721"
+record_count    = 50
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "BATS"
+path_in_source  = "dataset/bats/test.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/bats/test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 420995
+sha256          = "5d7b723ef16086714d44eec3b3ca2f2fbf950d4980786eb6b511db6d83bbe0f0"
+record_count    = 1799
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "BATS"
+path_in_source  = "dataset/bats/valid.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/bats/valid.jsonl"
+file_role       = "questions"
+split_label     = "valid"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 46530
+sha256          = "66de1f1ec9a7058029da3379e8a0b5339afb6f7bd885e8627249d5cd2d86809e"
+record_count    = 199
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "SCAN"
+path_in_source  = "dataset/scan/test.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/scan/test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 3180529
+sha256          = "3389960300e96b1e4191cc14971a24799d3b3e56b4cfcf9423bd1bbb08cabd29"
+record_count    = 1616
+
+[[file]]
+source          = "relbert_analogy_questions"
+dataset         = "SCAN"
+path_in_source  = "dataset/scan/valid.jsonl"
+stored_path     = "relbert_analogy_questions/dataset/scan/valid.jsonl"
+file_role       = "questions"
+split_label     = "valid"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 343356
+sha256          = "8d0ba524ad6a527df1b8f5eec7c348fe32149e39c454559c51f5dd929eb503bd"
+record_count    = 178
+
+[[file]]
+source          = "ekar_english"
+dataset         = "E-KAR"
+path_in_source  = "test.json"
+stored_path     = "ekar_english/test.json"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "ekar_question"
+record_id_field = "id"
+byte_size       = 251487
+sha256          = "a71bd48e2a8bf6f523fafef3a7f052196c1f40d5d2bbc3ee71dc1f72feccd39e"
+record_count    = 262
+
+[[file]]
+source          = "ekar_english"
+dataset         = "E-KAR"
+path_in_source  = "validation.json"
+stored_path     = "ekar_english/validation.json"
+file_role       = "questions"
+split_label     = "validation"
+serialization   = "jsonl"
+record_layout   = "ekar_question"
+record_id_field = "id"
+byte_size       = 110793
+sha256          = "36e33f104d5aca3d53dc148078c349f7fd95e88c56408a1a550f9c673379b9c3"
+record_count    = 118
+
+[[file]]
+source          = "analobench"
+dataset         = "AnaloBench"
+path_in_source  = "AnaloBench-T1-Subset-S1.csv"
+stored_path     = "analobench/AnaloBench-T1-Subset-S1.csv"
+file_role       = "questions"
+serialization   = "csv"
+record_layout   = "analobench_question"
+record_id_field = "Index"
+byte_size       = 179818
+sha256          = "48183efe4a52c793596be9466177c169c4468bc048c74312d947cd42604f7ca7"
+record_count    = 340
+
+[[file]]
+source          = "analobench"
+dataset         = "AnaloBench"
+path_in_source  = "AnaloBench-T1-Full-S1.csv"
+stored_path     = "analobench/AnaloBench-T1-Full-S1.csv"
+file_role       = "questions"
+serialization   = "csv"
+record_layout   = "analobench_question"
+record_id_field = "Index"
+byte_size       = 1302577
+sha256          = "fd74bf2afeb397de4c01acc8faca154918bf55521180148a2264d4736272144b"
+record_count    = 2460
+
+[[file]]
+source          = "arn_zenodo_11044026"
+dataset         = "ARN"
+path_in_source  = "Analogical Reasoning on Narratives (ARN) dataset.xlsx - Sheet1.csv"
+stored_path     = "arn_zenodo_11044026/arn.csv"
+file_role       = "questions"
+serialization   = "csv"
+record_layout   = "arn_question"
+record_id_field = "id"
+notes           = "Retained under the shorter name AEH gave it."
+byte_size       = 1256913
+sha256          = "a866fe5341ce4a29f00f24987a12278303b2b8ad788352f549b0fe051ad4a7a8"
+record_count    = 1095
+
+[[file]]
+source          = "relbert_scientific_and_creative_analogy"
+dataset         = "SCAN"
+path_in_source  = "data.jsonl"
+stored_path     = "relbert_scientific_and_creative_analogy/data.jsonl"
+file_role       = "mappings"
+serialization   = "jsonl"
+record_layout   = "scan_mapping"
+record_id_field = "id"
+byte_size       = 21838
+sha256          = "3b9cdb258e6763bc36faf296385df474f45e8bb2a788b6ac45f9db931401e9fc"
+record_count    = 45
+
+[[file]]
+source          = "scan_analogies"
+dataset         = "SCAN"
+path_in_source  = "data/SCAN_dataset.csv"
+stored_path     = "scan_analogies/data/SCAN_dataset.csv"
+file_role       = "mappings"
+serialization   = "csv"
+record_layout   = "scan_term_pair"
+byte_size       = 19988
+sha256          = "64fad80964c3584ad51930c70f031ede97938fa6dd716a42745ea8faa74d3c25"
+record_count    = 451

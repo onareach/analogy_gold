@@ -1,0 +1,24 @@
+# Exact versions in the working virtual environment (.venv), Python 3.11.
+# Written by `pip freeze` on 2026-11-25, after the environment was rebuilt from
+# pyproject.toml. The dependencies themselves are declared in pyproject.toml.
+# python-dotenv is present because pydantic-settings requires it.
+# Editable Git install with no remote (analogy-gold==0.1.0)
+# Editable install of this package (path was machine-specific in the development lockfile).
+-e .
+annotated-types==0.8.0
+click==8.5.1
+coverage==7.17.3
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+psycopg==3.3.9
+psycopg-binary==3.3.9
+pydantic==2.14.3
+pydantic-settings==2.16.3
+pydantic_core==2.50.4
+Pygments==2.21.0
+pytest==9.2.0
+pytest-cov==7.1.0
+python-dotenv==1.2.4
+typing-inspection==0.4.5
+typing_extensions==4.16.0

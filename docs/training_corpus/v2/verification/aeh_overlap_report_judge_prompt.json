@@ -1,0 +1,43 @@
+{
+ "what_this_is": "Overlap check of the analogy training corpus against the AEH evaluation-item manifest. See the head of check_corpus_overlap.py for the rules.",
+ "status": "pass",
+ "prohibited_matches": 0,
+ "examples_with_a_prohibited_match": 0,
+ "prohibited_by_rule": {},
+ "prohibited_by_benchmark": {},
+ "permitted_shared_knowledge_examples": {},
+ "corpus_files": {
+  "train": {
+   "path": "analogy_gold/data/exports/training_corpus/vetting/v2/generated/safeguard/prompt/train.jsonl",
+   "sha256": "c7066a7dd0fe0261abdac39c37994c1a83b0b3bb2b7a5c53f1cabe5451f4f78e",
+   "examples": 1
+  },
+  "validation": {
+   "path": "analogy_gold/data/exports/training_corpus/vetting/v2/generated/safeguard/prompt/validation.jsonl",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "examples": 0
+  }
+ },
+ "benchmark_manifest": {
+  "path": "results/analysis/eval_item_manifest/aeh_eval_items.jsonl",
+  "sha256": "24c321e08360d0db8d7a05e25d53ca3d5ed01e71f30250a54eeec7e13249a76f",
+  "items": 9723,
+  "items_by_benchmark": {
+   "analobench": 2800,
+   "arn": 1095,
+   "bats": 1998,
+   "ekar": 380,
+   "google": 550,
+   "sat": 374,
+   "scan": 1794,
+   "u2": 252,
+   "u4": 480
+  }
+ },
+ "checker": {
+  "path": "scripts/experiments/analogy_conditions_d_e/check_corpus_overlap.py",
+  "sha256": "75be6140dc16f9712ed07b1dd855df2003712ee42dda1b4186c2eabb58202add"
+ },
+ "checked_at_utc": "2026-12-05T02:08:39Z",
+ "prohibited": []
+}

@@ -1,0 +1,186 @@
+# Import configuration: material acquired on 2026-12-04 as prospective
+# analogy training material.
+#
+# Run with:   analogy-gold import config/import_training_sources.toml
+#
+# The form of this file is explained at the top of import_aeh_benchmarks.toml
+# and in docs/importing.md.
+#
+# Everything here was downloaded on 2026-12-04 by this project. Sizes,
+# checksums and record counts were taken from the downloaded files on that
+# day. docs/training_source_audit.md describes each source and what was found.
+#
+# The import stores each source record as it is. A record of AnalogyKB is one
+# relation, or one pair of relations, with the whole list of its terms inside
+# it: 943 records, not one record for each of its 1,224,360 listed term
+# sequences.
+#
+# Not every retained file is imported. StoryAnalogy's 360 multiple-choice
+# questions are one JSON array, which the import does not read. Of the 94
+# retained ParallelPARC files, the two imported here hold every released
+# analogy with its distractors; the rest are candidates, annotation records,
+# experiment files and code. docs/training_source_audit.md lists what is left.
+#
+# None of these layouts has a normalization procedure, so "analogy-gold
+# normalize" passes over these records.
+#
+# The E-KAR training file, acquired the same day, is in import_ekar_train.toml.
+
+# ---------------------------------------------------------------------------
+# Sources
+# ---------------------------------------------------------------------------
+
+[[source]]
+key         = "analogykb"
+name        = "siyuyuan/analogykb"
+location    = "https://github.com/siyuyuan/analogykb/tree/81d6db5ab9caed41e723b47993f3e6daa051104f"
+revision    = "81d6db5ab9caed41e723b47993f3e6daa051104f"
+citation    = "Yuan et al. 2024, ACL"
+license     = "None stated: the repository has no LICENSE file and its README names no license. The material was drawn from ConceptNet (CC BY-SA 4.0) and Wikidata (CC0)."
+acquired_on = 2026-12-04
+notes       = "GitHub repository. The four data files are the members of AnalogyKB.zip (21,128,654 bytes, sha256 f0adeef4e4ec49d89c9aa65682c1d2a22c98343e96d20d229c56b8d759939c34), which is retained beside them. The revision was the newest on 2026-12-04; the archive was last changed in commit 143f8cfa of 2023-05-05. The four files are byte-for-byte the copies AEH downloaded on 2026-11-14."
+
+[[source]]
+key         = "story_analogy"
+name        = "JoeyCheng/story_analogy"
+location    = "https://huggingface.co/datasets/JoeyCheng/story_analogy/tree/d70152d3847927e15a2e741ee0c6839fcfc4cc89"
+revision    = "d70152d3847927e15a2e741ee0c6839fcfc4cc89"
+citation    = "Jiayang et al. 2023, EMNLP"
+license     = "mit (dataset card header in README.md; the card gives no license text)"
+acquired_on = 2026-12-04
+notes       = "Hugging Face dataset repository. StoryAnalogy.csv is byte-for-byte the file at src/data/StoryAnalogy.csv of the GitHub repository loginaway/StoryAnalogy, commit 32ddf0e560d2d52af55e3c43bba6ee5aebdbefc3 (MIT License, Copyright 2023 Jiayang Cheng), which is retained beside it."
+
+[[source]]
+key         = "parallelparc"
+name        = "orensul/ParallelPARC"
+location    = "https://github.com/orensul/ParallelPARC/tree/5b88971a6ce1ba120e8bc6f78f2b2c8d623dc622"
+revision    = "5b88971a6ce1ba120e8bc6f78f2b2c8d623dc622"
+citation    = "Sultan, Bitton, Yosef & Shahaf 2024, NAACL"
+license     = "MIT License, Copyright 2024 Oren Sultan (LICENSE file of the repository; neither the READMEs nor the paper names a separate license for the data). The random paragraphs are from ProPara (allenai/propara, Apache-2.0)."
+acquired_on = 2026-12-04
+notes       = "GitHub repository. 90 of its 104 tracked files are retained; the 14 left out are Finder files, empty placeholder and cache files, and four helper programs."
+
+# ---------------------------------------------------------------------------
+# Datasets
+# ---------------------------------------------------------------------------
+
+[[dataset]]
+name        = "AnalogyKB"
+description = "Knowledge base of relations, each with a list of term pairs or term triples drawn from ConceptNet and Wikidata. Terms listed under one relation, or under two relations the authors identify as analogous, are offered as material for analogies. It holds no analogy questions."
+creators    = "Siyu Yuan, Jiangjie Chen, Changzhi Sun, Jiaqing Liang, Yanghua Xiao, Deqing Yang"
+citation    = "Yuan et al. 2024, \"ANALOGYKB: Unlocking Analogical Reasoning of Language Models with A Million-scale Knowledge Base\", ACL 2024, https://aclanthology.org/2024.acl-long.68"
+license     = "None stated by the authors. Drawn from ConceptNet (CC BY-SA 4.0) and Wikidata (CC0)."
+
+[[dataset]]
+name        = "StoryAnalogy"
+description = "Pairs of short stories, each pair rated by crowd workers for the similarity of its entities and of its relations. One story of a pair, or both, was written by a language model."
+creators    = "Cheng Jiayang, Lin Qiu, Tsz Ho Chan, Tianqing Fang, Weiqi Wang, Chunkit Chan, Dongyu Ru, Qipeng Guo, Hongming Zhang, Yangqiu Song, Yue Zhang, Zheng Zhang"
+citation    = "Jiayang et al. 2023, \"StoryAnalogy: Deriving Story-level Analogies from Large Language Models to Unlock Analogical Understanding\", EMNLP 2023, https://aclanthology.org/2023.emnlp-main.706"
+license     = "mit (dataset card header and the LICENSE file of the GitHub repository). The stories of two domains begin from ROCStories and ProPara text, and those of a third from SAT, U2, U4 and SCAN questions; the authors' right to license that material is not documented."
+notes       = "The 7,503 pairs of the domain 'wordanalogy' were made from SAT, U2, U4 and SCAN analogy questions, which AEH evaluates on."
+
+[[dataset]]
+name        = "ProPara-Logy"
+description = "Pairs of paragraphs describing analogous processes in science and engineering, made by the ParallelPARC pipeline, each with a list of corresponding relations, a distractor paragraph with events out of order, and a random paragraph. Every analogous paragraph was written by a language model."
+creators    = "Oren Sultan, Yonatan Bitton, Ron Yosef, Dafna Shahaf"
+citation    = "Sultan et al. 2024, \"ParallelPARC: A Scalable Pipeline for Generating Natural-Language Analogies\", NAACL 2024, https://aclanthology.org/2024.naacl-long.329"
+license     = "MIT License (repository). Random paragraphs and base titles are from ProPara (Apache-2.0)."
+
+# ---------------------------------------------------------------------------
+# Files
+# ---------------------------------------------------------------------------
+
+[[file]]
+source          = "analogykb"
+dataset         = "AnalogyKB"
+path_in_source  = "AnalogyKB.zip/Same_Relation_ConceptNet.json"
+stored_path     = "analogykb/Same_Relation_ConceptNet.json"
+file_role       = "relation term lists"
+serialization   = "jsonl"
+record_layout   = "analogykb_same_relation_conceptnet"
+byte_size       = 2818047
+sha256          = "73f4025aeb704d6606c4aa0f20d995c45973e48cdbe6dedd33f37b13cdf78e0a"
+record_count    = 27
+notes           = "One record for each ConceptNet relation. Its list holds 75,019 term pairs in all, each with a ConceptNet weight."
+
+[[file]]
+source          = "analogykb"
+dataset         = "AnalogyKB"
+path_in_source  = "AnalogyKB.zip/Same_Relation_Wikidata.json"
+stored_path     = "analogykb/Same_Relation_Wikidata.json"
+file_role       = "relation term lists"
+serialization   = "jsonl"
+record_layout   = "analogykb_same_relation_wikidata"
+byte_size       = 31936990
+sha256          = "a9bb779a26fb8c5c02950ec72c7b16192ef1a4350e3229b820e8b75f9912fcb7"
+record_count    = 813
+notes           = "One record for each Wikidata property. Its list holds 650,921 term pairs in all, each with a page-view count."
+
+[[file]]
+source          = "analogykb"
+dataset         = "AnalogyKB"
+path_in_source  = "AnalogyKB.zip/Analogous_Relation_ConceptNet.json"
+stored_path     = "analogykb/Analogous_Relation_ConceptNet.json"
+file_role       = "relation term lists"
+serialization   = "jsonl"
+record_layout   = "analogykb_analogous_relation_conceptnet"
+byte_size       = 726197
+sha256          = "3ecb789d10ec01e3e71ca6c71f82f8653843e916398373a664250d1a757b3cbd"
+record_count    = 5
+notes           = "One record for each of five relations the authors derived. Its list holds 11,829 term triples in all, each with a score."
+
+[[file]]
+source          = "analogykb"
+dataset         = "AnalogyKB"
+path_in_source  = "AnalogyKB.zip/Analogous_Relation_Wikidata.json"
+stored_path     = "analogykb/Analogous_Relation_Wikidata.json"
+file_role       = "relation term lists"
+serialization   = "jsonl"
+record_layout   = "analogykb_analogous_relation_wikidata"
+byte_size       = 27267997
+sha256          = "9809b8c8a889795c3ab600e79ec6c0a76359f59b30360760635b3e68284823c5"
+record_count    = 98
+notes           = "Records of two forms in one file. 78 name two Wikidata properties the authors identify as analogous and give a list of term pairs for each (382,168 pairs in all). 20 name one derived relation and give a list of term triples (104,423 in all). Every list entry has a page-view count."
+
+[[file]]
+source          = "story_analogy"
+dataset         = "StoryAnalogy"
+path_in_source  = "StoryAnalogy.csv"
+stored_path     = "story_analogy/huggingface_JoeyCheng_story_analogy/StoryAnalogy.csv"
+file_role       = "story pairs"
+serialization   = "csv"
+record_layout   = "story_analogy_pair"
+byte_size       = 5418292
+sha256          = "a74f1799ec6eec32a1d82aea5e036ac70c39feb298554c05da8382bf1d80319c"
+record_count    = 24388
+notes           = "The source gives a record no identifier and names no split. record_no is the row's position after the header, from 1."
+
+[[file]]
+source          = "parallelparc"
+dataset         = "ProPara-Logy"
+path_in_source  = "datasets/gold_test_set/gold_set_analogies_w_challenging_distractors_w_randoms.csv"
+stored_path     = "parallelparc/github_orensul_ParallelPARC/datasets/gold_test_set/gold_set_analogies_w_challenging_distractors_w_randoms.csv"
+file_role       = "paragraph pairs"
+split_label     = "gold test set"
+serialization   = "csv"
+record_layout   = "proparalogy_pair"
+record_id_field = "sample_id"
+byte_size       = 518642
+sha256          = "1982b96577d5b149bdd707e87edecc0e930fbd88aee437579bc27246ac35d2f7"
+record_count    = 310
+notes           = "The pairs that all three of the authors' annotators judged analogous. The header's first field name is empty; it holds a row number."
+
+[[file]]
+source          = "parallelparc"
+dataset         = "ProPara-Logy"
+path_in_source  = "datasets/silver_training_set/silver_set_analogies_w_challenging_distractors_w_random.csv"
+stored_path     = "parallelparc/github_orensul_ParallelPARC/datasets/silver_training_set/silver_set_analogies_w_challenging_distractors_w_random.csv"
+file_role       = "paragraph pairs"
+split_label     = "silver training set"
+serialization   = "csv"
+record_layout   = "proparalogy_pair"
+record_id_field = "sample_id"
+byte_size       = 676146
+sha256          = "7afe13a7ec1a077ceff93ff8de37fd82602b8fdada8af15013afe0a305a8a65f"
+record_count    = 403
+notes           = "The pairs labelled analogous by a language model only. sample_id is not unique: 8 values occur twice."

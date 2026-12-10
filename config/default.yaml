@@ -1,0 +1,9 @@
+# Reference only. No code reads this file: the application takes its settings
+# from the environment and .env (see src/analogy_gold/settings.py and
+# .env.example).
+postgres:
+  # Project-local cluster (scripts/pg_local.sh); not EnterpriseDB :5432
+  host: 127.0.0.1
+  port: 55432
+  database: analogy_gold
+  test_database: analogy_gold_test

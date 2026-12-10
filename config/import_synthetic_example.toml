@@ -1,0 +1,39 @@
+# Illustrative synthetic import (invented records only; redistributable).
+#
+# Copy the jsonl into data/raw first:
+#   mkdir -p data/raw/synthetic
+#   cp examples/synthetic_relbert/synthetic_test.jsonl data/raw/synthetic/
+# Then:
+#   analogy-gold import config/import_synthetic_example.toml
+#   analogy-gold verify-imports
+#   analogy-gold normalize
+#   analogy-gold verify-normalization
+
+[[source]]
+key         = "synthetic_example"
+name        = "analogy_gold synthetic example"
+location    = "examples/synthetic_relbert/"
+revision    = "release-staging"
+citation    = "Invented for Analogy_Gold documentation; not an external dataset"
+license     = "same as this repository's software licence, once chosen"
+acquired_on = 2026-12-10
+notes       = "Three invented multiple-choice items in the relbert_question record layout."
+
+[[dataset]]
+name        = "SyntheticRelbert"
+description = "Tiny invented word-pair analogy questions for documentation and smoke tests."
+creators    = "Analogy_Gold authors"
+license     = "same as this repository's software licence, once chosen"
+
+[[file]]
+source          = "synthetic_example"
+dataset         = "SyntheticRelbert"
+path_in_source  = "synthetic_test.jsonl"
+stored_path     = "synthetic/synthetic_test.jsonl"
+file_role       = "questions"
+split_label     = "test"
+serialization   = "jsonl"
+record_layout   = "relbert_question"
+byte_size       = 399
+sha256          = "0b3ebb70138c15646c8ca6f49fff6427cdda1f9f263f7b3924622b06f4d48825"
+record_count    = 3

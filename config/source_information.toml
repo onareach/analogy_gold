@@ -1,0 +1,286 @@
+# Source information: what the sources supply about their questions and
+# expressions beyond the questions themselves.
+#
+# Read by:   analogy-gold normalize
+#
+# The file has two kinds of entry.
+#
+#   [[classification_scheme]]   one field of one dataset's records that
+#                               classifies its questions      -> tbl_classification_scheme
+#   [[relation_vocabulary]]     one vocabulary of relation labels, with what
+#                               its authors have documented   -> tbl_relation_label
+#
+# The normalization takes the labels themselves from the imported records,
+# exactly as they stand. This file supplies only what the records do not
+# hold: our name and description for each scheme, and the authors' published
+# documentation of each relation label.
+#
+# A scheme or a label is written to the database once, when a file of its
+# dataset is normalized. A row already stored is never changed by a later
+# run. To change one, change the row in the database deliberately; changing
+# this file alone does nothing to it.
+#
+# Adding a dataset: carry out the source-field audit (docs/source_field_audit.md),
+# then add an entry here for every field that classifies its questions.
+
+# ---------------------------------------------------------------------------
+# Classification schemes
+#
+#   dataset       the dataset's name in tbl_import_dataset
+#   field         the field of its records that holds the label, as the source names it
+#   name          our name for the scheme
+#   description   what the labels say, as far as is established, and where
+#
+# The names and descriptions are ours. The eight names were approved on
+# 2026-12-03.
+# ---------------------------------------------------------------------------
+
+[[classification_scheme]]
+dataset = "SAT"
+field = "prefix"
+name = "SAT question note"
+description = "A note on where the question was taken from, in some records with an editorial remark. Free text, 185 different values. The abbreviations ML, KS and PDT are not explained in the retained material. Provisional: kept exactly as supplied until it is understood."
+
+[[classification_scheme]]
+dataset = "U2"
+field = "prefix"
+name = "U2 grade"
+description = "grade4 to grade12. The source's README counts 9 relation groups for U2 and does not describe them. Read as a school grade from the wording."
+
+[[classification_scheme]]
+dataset = "U4"
+field = "prefix"
+name = "U4 level"
+description = "low-intermediate to high-advanced. The source's README counts 5 relation groups for U4 and does not describe them. Read as a level of difficulty from the wording."
+
+[[classification_scheme]]
+dataset = "Google"
+field = "prefix"
+name = "Google relation category"
+description = "One of 14 categories of relation, such as capital-world and gram3-comparative. Not described in the source's README, which counts 2 relation groups for Google."
+
+[[classification_scheme]]
+dataset = "BATS"
+field = "prefix"
+name = "BATS relation file"
+description = "The path of the BATS file the question was built from, exactly as supplied. It names one of 4 categories and one of 40 relations. Not described in the source's README, which counts 3 relation groups for BATS. The path is kept whole; dividing it into category and relation is deferred."
+
+[[classification_scheme]]
+dataset = "SCAN"
+field = "prefix"
+name = "SCAN question analogy type"
+description = "science or metaphor, as relbert/analogy_questions labels each question. It is a label of the question. The type a SCAN mapping carries is a different thing, kept in tbl_system_analogy.source_analogy_type under the mapping's own origin."
+
+[[classification_scheme]]
+dataset = "ARN"
+field = "analogy_level"
+name = "ARN analogy level"
+description = "far or near. In the ARN paper (Sourati et al., arXiv:2310.00996) a far analogy shares a system of relations with the query narrative without surface similarity, and a near analogy shares both. The retained file does not define the values."
+
+[[classification_scheme]]
+dataset = "ARN"
+field = "distractor_similarity"
+name = "ARN distractor similarity"
+description = "high or low. The ARN paper speaks of near and far distractors, by the number of surface similarities to the query narrative. The retained file does not define the values, and reading high as near is ours."
+
+# ---------------------------------------------------------------------------
+# Relation vocabularies
+#
+#   name                  whose labels these are. The layout of a file says
+#                         which vocabulary its annotations use
+#                         (normalizing/layouts.py: RELATION_READERS)
+#   documented_in         where the names, groups and definitions were taken from
+#   interpretation_note   what, in every row of the vocabulary, is our reading
+#                         and not the authors' statement
+#
+#   [[relation_vocabulary.label]]
+#   source_label          the label as the source's records write it
+#   relation_name         the name its authors give it        \
+#   relation_group        the group its authors place it in    > in the authors' own wording
+#   definition            its authors' definition              /
+#   interpretation_note   replaces the vocabulary's note for this label
+#
+# Every documented label is stored, whether or not a record uses it. A label
+# that a record uses and that is not listed here is stored with the label
+# alone.
+#
+# E-KAR. The records hold codes only: "R3.7". The names, groups and
+# definitions below are copied from Table 5 of the E-KAR paper, wording and
+# spelling as printed (including "The meaning of two terms are" and "Two
+# term are"). The table gives an example and a coverage figure for each
+# relation as well; those are left in the paper, which is retained.
+# ---------------------------------------------------------------------------
+
+[[relation_vocabulary]]
+name = "E-KAR"
+documented_in = "Chen et al. (2022), E-KAR: A Benchmark for Rationalizing Natural Language Analogical Reasoning, Findings of ACL 2022, pages 3941-3955, Appendix B, Table 5. https://aclanthology.org/2022.findings-acl.311 Retained as data/raw/ekar_english/documentation/2022.findings-acl.311.pdf."
+interpretation_note = "E-KAR's records write this code and say nothing else of it. The name, group and definition are the authors', from Table 5 of their paper. The table heads each group with a code and a name, such as 'R3: Intension', and numbers the relations within a group from 1. It does not write the codes found in the records. Taking the code to mean the relation with that number in that group, as R3.7 the seventh relation of R3, is our reading."
+
+[[relation_vocabulary.label]]
+source_label = "R1.1"
+relation_name = "synonym_of"
+relation_group = "R1: Semantic"
+definition = "The meanings of two terms are similar."
+
+[[relation_vocabulary.label]]
+source_label = "R1.2"
+relation_name = "antonym_of"
+relation_group = "R1: Semantic"
+definition = "The meaning of two terms are opposite or used to express different concepts."
+
+[[relation_vocabulary.label]]
+source_label = "R2.1"
+relation_name = "identical_to"
+relation_group = "R2: Extension"
+definition = "The meanings of two terms are identical."
+
+[[relation_vocabulary.label]]
+source_label = "R2.2"
+relation_name = "is_a"
+relation_group = "R2: Extension"
+definition = "One term is the hypernym of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R2.3"
+relation_name = "part_of"
+relation_group = "R2: Extension"
+definition = "One term is a part of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R2.4"
+relation_name = "juxtaposition_to"
+relation_group = "R2: Extension"
+definition = "Two terms belong to the same hypernym or have the same properties or functions."
+
+[[relation_vocabulary.label]]
+source_label = "R2.5"
+relation_name = "contradictory_to"
+relation_group = "R2: Extension"
+definition = "Two term are contradictory to each other."
+
+[[relation_vocabulary.label]]
+source_label = "R2.6"
+relation_name = "contrary_to"
+relation_group = "R2: Extension"
+definition = "Two propositions cannot both be true, but can both be false."
+
+[[relation_vocabulary.label]]
+source_label = "R2.7"
+relation_name = "intersection_to"
+relation_group = "R2: Extension"
+definition = "The extension of the two terms intersects."
+
+[[relation_vocabulary.label]]
+source_label = "R2.8"
+relation_name = "utterly_different"
+relation_group = "R2: Extension"
+definition = "The extensions of terms do not overlap."
+
+[[relation_vocabulary.label]]
+source_label = "R3.1"
+relation_name = "attribute_of"
+relation_group = "R3: Intension"
+definition = "One term is the attribute of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.2"
+relation_name = "probabilistic_attribute"
+relation_group = "R3: Intension"
+definition = "One term is probably the attribute of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.3"
+relation_name = "has_function"
+relation_group = "R3: Intension"
+definition = "One term has the function of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.4"
+relation_name = "metaphor"
+relation_group = "R3: Intension"
+definition = "A term is the metaphor of the other, reflecting something abstract indirectly."
+
+[[relation_vocabulary.label]]
+source_label = "R3.5"
+relation_name = "takes_place_in"
+relation_group = "R3: Intension"
+definition = "A term takes place in the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.6"
+relation_name = "located_in"
+relation_group = "R3: Intension"
+definition = "A term is located in the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.7"
+relation_name = "made_of"
+relation_group = "R3: Intension"
+definition = "One term is the raw material of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.8"
+relation_name = "tool_of"
+relation_group = "R3: Intension"
+definition = "One term is the tool of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.9"
+relation_name = "target_of"
+relation_group = "R3: Intension"
+definition = "One term is the target of the other."
+
+[[relation_vocabulary.label]]
+source_label = "R3.10"
+relation_name = "corresponds_to"
+relation_group = "R3: Intension"
+definition = "Terms generally correspond to each other."
+
+[[relation_vocabulary.label]]
+source_label = "R4.1"
+relation_name = "subject-predicate"
+relation_group = "R4: Grammar"
+definition = "The originator of the action and the action itself."
+
+[[relation_vocabulary.label]]
+source_label = "R4.2"
+relation_name = "verb-object"
+relation_group = "R4: Grammar"
+definition = "The action and the object on which the action acts."
+
+[[relation_vocabulary.label]]
+source_label = "R4.3"
+relation_name = "head-modifier"
+relation_group = "R4: Grammar"
+definition = "The preceding term modifies the other."
+
+[[relation_vocabulary.label]]
+source_label = "R4.4"
+relation_name = "subject-object"
+relation_group = "R4: Grammar"
+definition = "The originator and receiver of an action."
+
+[[relation_vocabulary.label]]
+source_label = "R5.1"
+relation_name = "result_of"
+relation_group = "R5: Association"
+definition = "One term causes the other."
+
+[[relation_vocabulary.label]]
+source_label = "R5.2"
+relation_name = "follow"
+relation_group = "R5: Association"
+definition = "The terms have a chronological or other sequential relationship, but one term does not cause the other."
+
+[[relation_vocabulary.label]]
+source_label = "R5.3"
+relation_name = "sufficient_to"
+relation_group = "R5: Association"
+definition = "One term is a sufficient condition for the other."
+interpretation_note = "No imported E-KAR record writes this code. It was formed by us, on the pattern of the codes the records do write, for the third relation of group R5 in Table 5 of the authors' paper, so that the documented vocabulary is complete. The name, group and definition are the authors'. The paper gives this relation a coverage of 0.0% in the test set."
+
+[[relation_vocabulary.label]]
+source_label = "R5.4"
+relation_name = "necessary_to"
+relation_group = "R5: Association"
+definition = "One term is a necessary condition for the other."

@@ -1,0 +1,50 @@
+# Nothing below is distributed by this repository. See NOTICE.md.
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+.aws/
+
+# Python
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.Python
+
+# Local PostgreSQL cluster and dumps (regenerable; hold third-party text once imported)
+data/pgdata/
+data/pgdata/**
+data/pgdata.log
+backups_analogy_gold/
+*.dump
+*.log
+
+# Retained third-party sources and derived exports (never commit)
+data/raw/*
+!data/raw/.gitkeep
+data/staging/*
+!data/staging/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/external/*
+!data/external/.gitkeep
+data/pre_revision/*
+!data/pre_revision/README.md
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

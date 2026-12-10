@@ -1,0 +1,60 @@
+# Import configuration: the E-KAR training file, acquired on 2026-12-04.
+#
+# Run with:   analogy-gold import config/import_ekar_train.toml
+#
+# The form of this file is explained at the top of import_aeh_benchmarks.toml
+# and in docs/importing.md.
+#
+# This file is kept apart from import_training_sources.toml for one reason.
+# Its records have the layout of the E-KAR files already normalized
+# (ekar_question). Once they are imported, "analogy-gold normalize" will
+# normalize all 868 of them, and until it has, "analogy-gold
+# verify-normalization" reports 868 imported question records without a
+# question. Import this file when its normalization is to follow.
+
+# ---------------------------------------------------------------------------
+# Source
+# ---------------------------------------------------------------------------
+
+[[source]]
+key         = "ekar_english_20261204"
+name        = "jiangjiechen/ekar_english"
+location    = "https://huggingface.co/datasets/jiangjiechen/ekar_english/tree/a4aa3ae597a4308ef79cd34138a2ddeba611ed51"
+revision    = "a4aa3ae597a4308ef79cd34138a2ddeba611ed51"
+citation    = "Chen et al. 2022, ACL Findings"
+license     = "afl-3.0 (dataset card header in README.md; the card's Licensing Information section is not filled in)"
+acquired_on = 2026-12-04
+notes       = "Hugging Face dataset repository. A second acquisition from the revision that supplied test.json and validation.json on 2026-11-10; this one supplies train.json. The revision was still the newest on 2026-12-04, and test.json and validation.json downloaded again had the checksums of the files imported earlier."
+
+# ---------------------------------------------------------------------------
+# Dataset
+# ---------------------------------------------------------------------------
+
+# E-KAR is already in the database. The entry repeats what
+# import_aeh_benchmarks.toml says, because a file must name a dataset that
+# its configuration lists; the existing row is used and nothing is added.
+[[dataset]]
+name        = "E-KAR"
+description = "Explainable Knowledge-intensive Analogical Reasoning benchmark, English version. Multiple-choice analogy questions with explanations."
+creators    = "Jiangjie Chen, Rui Xu, Ziquan Fu, Wei Shi, Zhongqiao Li, Xinbo Zhang, Changzhi Sun, Lei Li, Yanghua Xiao, Hao Zhou"
+citation    = "Chen et al. 2022, \"E-KAR: A Benchmark for Rationalizing Natural Language Analogical Reasoning\", Findings of ACL 2022, https://aclanthology.org/2022.findings-acl.311"
+license     = "afl-3.0 (dataset card header; the card's Licensing Information section is not filled in)"
+
+# ---------------------------------------------------------------------------
+# File
+# ---------------------------------------------------------------------------
+
+[[file]]
+source          = "ekar_english_20261204"
+dataset         = "E-KAR"
+path_in_source  = "train.json"
+stored_path     = "ekar_english/train.json"
+file_role       = "questions"
+split_label     = "train"
+serialization   = "jsonl"
+record_layout   = "ekar_question"
+record_id_field = "id"
+byte_size       = 815135
+sha256          = "2120b2fbf7c2853100c51bd73bbc3c9609c6ead21142cfdd5ff42d10f1d97766"
+record_count    = 868
+notes           = "The dataset card states 870 training questions. The file holds 868."

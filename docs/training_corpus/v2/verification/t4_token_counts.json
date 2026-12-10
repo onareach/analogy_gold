@@ -1,0 +1,30 @@
+{
+ "tokenizer": {
+  "repo_id": "google/flan-t5-large",
+  "revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+  "parameters": 783150080,
+  "downloaded": "2026-11-12T19:28:19+00:00"
+ },
+ "tokenizer_class": "T5Tokenizer",
+ "files": {
+  "train": {
+   "examples": 9456,
+   "longest_input": 393,
+   "longest_output": 125,
+   "total_input_tokens": 737527,
+   "total_output_tokens": 174754,
+   "counts_differing_from_the_corpus": 0,
+   "over_512_input_or_128_output": 0
+  },
+  "validation": {
+   "examples": 1000,
+   "longest_input": 358,
+   "longest_output": 113,
+   "total_input_tokens": 76777,
+   "total_output_tokens": 18265,
+   "counts_differing_from_the_corpus": 0,
+   "over_512_input_or_128_output": 0
+  }
+ },
+ "status": "pass"
+}

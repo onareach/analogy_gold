@@ -1,0 +1,400 @@
+{"id": "analogykb-00477", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-01510", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-02385", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-02700", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-01221", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-00003", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00983", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": true}
+{"id": "analogykb-00669", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00688", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-02179", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": true}
+{"id": "analogykb-00926", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-01192", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00136", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-01144", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-01646", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-01156", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00148", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00204", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": true}
+{"id": "analogykb-01840", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-e1ac83-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-a5710d-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-e732a7-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-452a83-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": true}
+{"id": "ekar-32e5dc-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-29a6b4-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-c76af5-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-23d75a-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-61c6ac-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-c3da94-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": true}
+{"id": "ekar-b96ffe-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": false}
+{"id": "ekar-0d024f-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": false}
+{"id": "ekar-e6305f-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": false}
+{"id": "ekar-662a88-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": false}
+{"id": "ekar-e8924e-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "multi-term", "weight": null, "individual": false}
+{"id": "ekar-0911d9-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "multi-term", "weight": null, "individual": true}
+{"id": "ekar-210c0c-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "multi-term", "weight": null, "individual": false}
+{"id": "story-03974-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": false}
+{"id": "story-20843-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": false}
+{"id": "story-04465-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": true}
+{"id": "story-09449-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": true}
+{"id": "story-18403-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": false}
+{"id": "story-20461-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": true}
+{"id": "story-08617-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": false}
+{"id": "story-18973-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": true}
+{"id": "story-11696-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": true}
+{"id": "story-10868-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-24240-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": false}
+{"id": "story-18123-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-02525-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": true}
+{"id": "story-17960-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "proparalogy-gold-120-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": true}
+{"id": "proparalogy-silver-056-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-gold-296-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.0, "individual": true}
+{"id": "proparalogy-silver-043-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-gold-189-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": true}
+{"id": "proparalogy-silver-258-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-silver-034-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-silver-292-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-silver-067-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-silver-375-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": true}
+{"id": "proparalogy-gold-235-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": true}
+{"id": "proparalogy-gold-187-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-gold-096-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": true}
+{"id": "proparalogy-gold-234-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": false}
+{"id": "proparalogy-gold-159-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": true}
+{"id": "proparalogy-silver-396-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": false}
+{"id": "ekar-4a206c-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "story-11744-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": false}
+{"id": "ekar-3465ec-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": true}
+{"id": "ekar-4d2a91-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "proportional", "weight": null, "individual": false}
+{"id": "ekar-8c8abd-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "multi-term", "weight": null, "individual": true}
+{"id": "ekar-cb9932-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 1.0, "individual": false}
+{"id": "proparalogy-gold-243-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "story-11275-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": false}
+{"id": "analogykb-01345", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": true}
+{"id": "analogykb-00462", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": true}
+{"id": "proparalogy-gold-241-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": true}
+{"id": "story-12552-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": false}
+{"id": "analogykb-01755", "stratum": "side_check", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00318", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": true}
+{"id": "proparalogy-silver-138-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "ekar-e6ca34-en-explanation", "stratum": "side_check", "cell": "E-KAR | explanation", "form": "proportional", "weight": null, "individual": true}
+{"id": "story-11913-generation", "stratum": "side_check", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": null, "individual": true}
+{"id": "proparalogy-silver-308-explanation", "stratum": "side_check", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": null, "individual": false}
+{"id": "story-16189-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": false}
+{"id": "proparalogy-silver-281-recognition", "stratum": "side_check", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": null, "individual": false}
+{"id": "ekar-103d78-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "proportional", "weight": null, "individual": false}
+{"id": "analogykb-00314", "stratum": "side_check", "cell": "AnalogyKB | completion", "form": "proportional", "weight": null, "individual": true}
+{"id": "story-12667-recognition", "stratum": "side_check", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": null, "individual": false}
+{"id": "ekar-e62875-en-recognition", "stratum": "side_check", "cell": "E-KAR | recognition", "form": "multi-term", "weight": null, "individual": false}
+{"id": "analogykb-00222", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00154", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00532", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00418", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": true}
+{"id": "analogykb-01858", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00472", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-02298", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-01724", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00342", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00922", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-02104", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": true}
+{"id": "analogykb-00604", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": false}
+{"id": "analogykb-00458", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6153846153846154, "individual": true}
+{"id": "analogykb-02124", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-02130", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01976", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00417", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-00185", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01442", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-00882", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01260", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00686", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01398", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-02287", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01803", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00085", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01472", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00232", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-00240", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01948", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00384", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00640", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01541", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-00824", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01479", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00762", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-00984", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00760", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01549", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-02422", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01524", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-02113", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00234", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-02658", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01859", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01692", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": true}
+{"id": "analogykb-00798", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-01599", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-00989", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "analogykb-02349", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 6.4324324324324325, "individual": false}
+{"id": "ekar-08da8f-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-e49551-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": true}
+{"id": "ekar-6fdb43-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-5d9b75-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": true}
+{"id": "ekar-b0b8d8-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-eafd1d-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": false}
+{"id": "ekar-7c272a-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": true}
+{"id": "ekar-70f23f-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": false}
+{"id": "ekar-f6a74e-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": false}
+{"id": "ekar-8ce8d7-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-296e07-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-c9a7b2-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": false}
+{"id": "ekar-59feab-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-6b9ddf-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-f9176a-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 2.75, "individual": false}
+{"id": "ekar-581e1c-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 2.75, "individual": false}
+{"id": "ekar-00bcd9-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-ecc00c-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-af0285-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-296e07-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-80e19f-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-b36172-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-d59689-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-b7cd5f-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-d9a5f2-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-85ef8e-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-944c91-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-3a744d-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 3.6470588235294117, "individual": true}
+{"id": "ekar-4c8c21-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-c4329c-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-98036d-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-2da794-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 3.6470588235294117, "individual": false}
+{"id": "ekar-148ffa-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 3.6470588235294117, "individual": false}
+{"id": "proparalogy-gold-026-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": true}
+{"id": "proparalogy-silver-223-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-153-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-279-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-gold-140-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-255-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-gold-087-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-gold-074-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-042-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-230-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": true}
+{"id": "proparalogy-gold-043-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-381-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-silver-232-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-gold-219-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 2.2142857142857144, "individual": false}
+{"id": "proparalogy-gold-262-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-gold-024-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-silver-048-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-silver-361-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-gold-021-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-silver-214-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-gold-035-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-gold-194-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-gold-108-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-gold-305-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-silver-204-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-silver-101-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "proparalogy-silver-350-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.5384615384615385, "individual": false}
+{"id": "story-10293-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-08946-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-23179-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-10131-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-09340-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-07651-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-16225-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-11712-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-13290-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-05343-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-23632-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-02033-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-05750-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-13223-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-06981-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-11942-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-08037-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-00572-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-02887-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-13465-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-03842-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-00747-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-23057-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-13197-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-00257-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-08550-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-21848-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-12109-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-11923-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-16966-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-23234-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-15904-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": true}
+{"id": "story-16859-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-10023-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-18695-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 6.228571428571429, "individual": false}
+{"id": "story-17815-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-21754-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-10717-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-09909-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-21851-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-20933-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-07379-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-11728-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": true}
+{"id": "story-09020-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-07011-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-14939-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": true}
+{"id": "story-21502-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-18121-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": true}
+{"id": "story-08094-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-16674-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-00944-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": true}
+{"id": "story-03432-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-24218-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-04964-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-08819-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-14670-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-02474-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": true}
+{"id": "story-16026-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-12519-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-24285-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-03930-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-07404-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": true}
+{"id": "story-00325-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-03220-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-08879-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-05737-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-23596-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-23861-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-11361-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "story-23263-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 6.257142857142857, "individual": false}
+{"id": "analogykb-01776", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "analogykb-00810", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "analogykb-00200", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "analogykb-00944", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6666666666666667, "individual": false}
+{"id": "analogykb-01550", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "analogykb-01098", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.6666666666666667, "individual": false}
+{"id": "analogykb-02293", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02202", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00834", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00731", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": true}
+{"id": "analogykb-02084", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02138", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00866", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": true}
+{"id": "analogykb-01665", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-01289", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00773", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02448", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02690", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00894", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00753", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02638", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02762", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": true}
+{"id": "analogykb-01299", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": true}
+{"id": "analogykb-02489", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-01691", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02276", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-02209", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": true}
+{"id": "analogykb-00228", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": false}
+{"id": "analogykb-00219", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 2.0, "individual": true}
+{"id": "ekar-2a6f7e-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "ekar-77d197-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 1.6666666666666667, "individual": false}
+{"id": "ekar-b46c50-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "ekar-b7d120-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 1.6666666666666667, "individual": false}
+{"id": "ekar-452a83-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 1.6666666666666667, "individual": true}
+{"id": "ekar-f941c0-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 1.6666666666666667, "individual": true}
+{"id": "ekar-5de0e1-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.8888888888888888, "individual": true}
+{"id": "ekar-92302b-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.8888888888888888, "individual": false}
+{"id": "ekar-c439c4-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.8888888888888888, "individual": false}
+{"id": "ekar-4a2e17-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 1.8888888888888888, "individual": true}
+{"id": "ekar-aa435d-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 1.8888888888888888, "individual": false}
+{"id": "ekar-56fa29-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.8888888888888888, "individual": false}
+{"id": "ekar-7fd996-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.8888888888888888, "individual": false}
+{"id": "ekar-0b2656-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 1.8888888888888888, "individual": true}
+{"id": "ekar-71c87f-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "multi-term", "weight": 1.8888888888888888, "individual": true}
+{"id": "proparalogy-silver-128-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.8333333333333333, "individual": true}
+{"id": "proparalogy-silver-355-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-gold-032-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-silver-401-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-silver-028-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-silver-159-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-silver-354-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-silver-201-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-gold-046-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-gold-141-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.8333333333333333, "individual": true}
+{"id": "proparalogy-gold-221-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.8333333333333333, "individual": false}
+{"id": "proparalogy-gold-125-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.8333333333333333, "individual": true}
+{"id": "story-24352-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-12792-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": true}
+{"id": "story-10141-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-18570-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-04304-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-17964-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-17470-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-21558-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-05087-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-12460-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-18283-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": true}
+{"id": "story-17188-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-08521-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-21109-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-00949-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": true}
+{"id": "story-11034-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": true}
+{"id": "story-20906-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-11937-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-23706-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-07773-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-18928-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-03567-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-20959-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-08510-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-19353-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-06329-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-01706-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-10115-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-10573-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-11007-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-17719-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-13668-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-12419-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "story-19540-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 2.0588235294117645, "individual": false}
+{"id": "analogykb-01404", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-01176", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-01180", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-02352", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-01408", "stratum": "first_pass", "cell": "AnalogyKB | completion", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-02093", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-02604", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-01523", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-02191", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-00131", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-01249", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-00736", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-00681", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-01291", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "analogykb-00775", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-02028", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "analogykb-01374", "stratum": "first_pass", "cell": "AnalogyKB | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "ekar-23d4e8-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "multi-term", "weight": 1.0, "individual": true}
+{"id": "ekar-9028e8-en-explanation", "stratum": "first_pass", "cell": "E-KAR | explanation", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "ekar-b28511-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.0, "individual": true}
+{"id": "ekar-462cc9-en-recognition", "stratum": "first_pass", "cell": "E-KAR | recognition", "form": "proportional", "weight": 1.0, "individual": false}
+{"id": "proparalogy-silver-191-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "proparalogy-silver-293-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": true}
+{"id": "proparalogy-gold-091-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "proparalogy-silver-289-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "proparalogy-silver-313-explanation", "stratum": "first_pass", "cell": "ProPara-Logy | explanation", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "proparalogy-silver-077-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.0, "individual": true}
+{"id": "proparalogy-gold-116-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.0, "individual": true}
+{"id": "proparalogy-gold-095-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "proparalogy-silver-150-recognition", "stratum": "first_pass", "cell": "ProPara-Logy | recognition", "form": "scientific process", "weight": 1.0, "individual": false}
+{"id": "story-15768-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-03482-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": true}
+{"id": "story-23273-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-08023-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-17145-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-19902-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": true}
+{"id": "story-02565-generation", "stratum": "first_pass", "cell": "StoryAnalogy | generation", "form": "narrative", "weight": 1.0, "individual": true}
+{"id": "story-19970-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-03854-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 1.0, "individual": false}
+{"id": "story-09254-recognition", "stratum": "first_pass", "cell": "StoryAnalogy | recognition", "form": "narrative", "weight": 1.0, "individual": true}

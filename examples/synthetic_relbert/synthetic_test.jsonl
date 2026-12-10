@@ -1,0 +1,3 @@
+{"stem": ["alpha", "beta"], "choice": [["gamma", "delta"], ["epsilon", "zeta"], ["eta", "theta"]], "answer": 0, "prefix": "synthetic"}
+{"stem": ["river", "bank"], "choice": [["ledger", "teller"], ["shore", "mud"], ["coin", "mint"]], "answer": 1, "prefix": "synthetic"}
+{"stem": ["seed", "plant"], "choice": [["egg", "bird"], ["spark", "fire"], ["page", "book"]], "answer": 0, "prefix": "synthetic"}

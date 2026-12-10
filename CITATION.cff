@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Analogy_Gold: a PostgreSQL workbench for analogy dataset provenance and normalization (v0.1.0)"
+abstract: >-
+  Initial public release (v0.1.0) of Analogy_Gold: research infrastructure for
+  consolidating analogy materials with provenance and normalizing supported layouts
+  into a common schema. A separate file-based builder can apply overlap exclusions
+  when constructing one AEH training corpus. Broader duplication analysis,
+  database-backed controlled corpus export, and inference-time relational information
+  controls remain roadmap items.
+authors:
+  - family-names: Long
+    given-names: David
+version: "0.1.0"
+date-released: "2026-12-10"
+license: Apache-2.0
+repository-code: "https://github.com/onareach/analogy_gold"
+keywords:
+  - analogical reasoning
+  - dataset provenance
+  - overlap control
+  - PostgreSQL
+  - evaluation
+preferred-citation:
+  type: software
+  title: "Analogy_Gold: a PostgreSQL workbench for analogy dataset provenance and normalization (v0.1.0)"
+  authors:
+    - family-names: Long
+      given-names: David
+  year: 2026
+  url: "https://github.com/onareach/analogy_gold"
+  notes: "Initial release of an ongoing research project. Companion evaluation harness: https://github.com/onareach/analogy_evaluation_harness"
